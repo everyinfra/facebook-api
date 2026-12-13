@@ -428,6 +428,12 @@ Facebook 有 18 个能力：关键词搜索、主页或对象详情、用户内�
 }
 ```
 
+## Updates
+
+One data API test like the ones above, every day on Telegram: [t.me/everyinfra](https://t.me/everyinfra)
+
+每天一条数据接口实测，发在 Telegram 频道：[t.me/everyinfra](https://t.me/everyinfra)
+
 <!-- company-info -->
 ## Company
 
